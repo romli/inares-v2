@@ -1,0 +1,77 @@
+/* ─── INARES v2 — Tailwind v4 Global Styles ─────────────── */
+@import "tailwindcss";
+
+/* ─── Custom CSS Variables ─────────────────────────────── */
+:root {
+  --color-offwhite: #fafaf8;
+  --color-charcoal: #1a1a1a;
+  --color-sage: #5a7a6a;
+  --color-sage-light: #e8f0ec;
+  --color-sage-dark: #3d5a4e;
+  --color-wa: #25D366;
+  --color-border: #e2e0dc;
+  --color-muted: #8a8a86;
+  --color-surface: #ffffff;
+  --color-bg2: #f3f1ed;
+  --nav-h: 68px;
+  --transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Dark mode overrides */
+.dark {
+  --color-offwhite: #121210;
+  --color-charcoal: #f0efe8;
+  --color-sage: #7a9a8a;
+  --color-sage-light: #1e2a22;
+  --color-sage-dark: #9aba9a;
+  --color-border: #2a2a26;
+  --color-muted: #7a7a74;
+  --color-surface: #1a1a18;
+  --color-bg2: #22221e;
+}
+
+/* ─── Base Styles ─────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  background: var(--color-offwhite);
+  color: var(--color-charcoal);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.3s, color 0.3s;
+}
+
+.dark body {
+  background: var(--color-offwhite);
+}
+
+/* ─── Scroll-Reveal Animation ─────────────────────────── */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.6s ease-out both;
+}
+
+.animate-fade-up-delay-1 {
+  animation-delay: 0.1s;
+}
+
+.animate-fade-up-delay-2 {
+  animation-delay: 0.2s;
+}
+
+.animate-fade-up-delay-3 {
+  animation-delay: 0.3s;
+}
